@@ -1,0 +1,28 @@
+# Dependency folders
+node_modules/
+
+# Compilation outputs
+dist/
+build/
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+main
+
+# Env configurations
+.env
+.env.local
+
+# Databases
+data/
+*.db
+*.sqlite
+
+# Logs
+*.log
+npm-debug.log*
+
+# Prometheus data
+data/prometheus/
