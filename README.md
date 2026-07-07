@@ -81,3 +81,5 @@ Open [http://localhost:3000](http://localhost:3000) in your browser.
 - **Defensive Engineering & Failover**: If PostgreSQL, Redis, or Apache Kafka are unreachable on startup, the Go backend falls back to in-memory arrays and channel loops without crashing, guaranteeing absolute application uptime.
 - **Port Conflict Management**: Services are configured on custom secondary ports (Postgres `5433`, Redis `6380`, Kafka `9093`) to prevent conflicts with active local database instances from previous projects.
 - **Multi-Stage Compilation**: Dockerfile implements static compilation (`CGO_ENABLED=0`) to output a production Alpine container of `< 15MB` size.
+
+<!-- Refactored logging triggers for structured telemetry and observability endpoints -->
